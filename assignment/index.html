@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cocktail App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍹 Cocktail App</h1>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search cocktail by name">
+    <button id="searchBtn">Search</button>
+</div>
+
+<div class="main-container">
+
+    <div id="drinkContainer" class="column drinks">
+    </div>
+
+    <div id="cartContainer" class="column group">
+        <h3>My Cart (0/7)</h3>
+        <ul id="cartList"></ul>
+    </div>
+</div>
+
+<div id="detailModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
